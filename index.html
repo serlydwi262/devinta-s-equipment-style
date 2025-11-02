@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+content="width=device-widht,
+initial-scale=1.0">
+    <title>Devinta's Equipment & Style - Gaya Terkini</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@300;400;600;&display=swap"
+rel="stylesheet">
+    <link rel="stylesheet" href="script.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><a
+href="index.html">Devinta's Equipment & Style</a></div>
+    <nav>
+    <a href="index.html"
+onclick="resetFilter()">Beranda</a>
+        <a href="#new-arrivals">Koleksi</a>
+        <a href="#" onclick="showModal('contact-modal')">Kontak</a>
+        <a href="#"
+onclick="showCart()">Keranjang (<span
+id="cart-count">0</span>)</a>
+        </nav>
+        <div class="nav-icons">
+            <i class="fas fa-search" onclick="showModal('search-modal')" style="cursor: pointer; margin-right: 15px;"></i>
+            <i class="fas fa-user"onclick="showModal('user-modal')"
+style="cursor: pointer;"></i>
+    </div>
+</header>
+
+<section class="hero-section">
+    <div class="hero-content">
+        <p class="subtitle">Edisi Terbatas | Kualitas Premium</p>
+        <h1>Ciptakan Kembali Gaya Anda dengan Pilihan Terbaik Kami</h1>
+        <button class="cta-button" onclick="window.location.href='#new-arrivals'">Lihat Koleksi <i class="fas fa-arrow-right"></i></ibutton>
+        </div>
+    </section>
+
+    <section class="category-highlight">
+        <h2>Telusuri Kategori Populer</h2>
+        <div class="category-grid">
+        </div>
+    </section>
+
+    <section class="product-listing"
+id="new-arrivals">
+    <h2> Rekomendasi Spesial</h2>
+    <div class="product-grid"
+id="product-list">
+    </div>
+</section>
+
+<footer>
+    <p>Devinta's Equipment & Style & copy; 2025. All Right Reserved.</p>
+    <div class="social-links">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+    </div>
+</footer>
+
+<div id="cart-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-button" onclick="closeModal('cart-modal')">&times;</span>
+        <h2>Keranjang Belanja</h2>
+        <div id="cart-items"></div>
+        <div class="cart-summary">
+            <p>Total: <span id="cart-total">Rp0</span></p>
+            <button class="checkout-button cta-button"
+            onclick="processCheckout()">Proses Pembayaran</button>
+        </div>
+    </div>
+</div>
+
+<div id="search-modal" class="modal">
+    <div class="modal-content"
+style="max-width: 400px; text-align:center;">
+        <span class="close-button" onclick="closeModal('search-modal')">&times;</span>
+        <h2>Cari Produk</h2>
+        <input type="text" id="search-input" placeholder="Ketik nama produk, kategori, atau gaya..." autofocus>
+        <button onclick="performSearch()" class="cta-button" style="width: 100%;margin-top: 15px;">
+         <i class="fas fa-search"></i>
+        </button>
+    </div>
+</div>
+
+<div id="user-modal" class="modal">
+    <div class="modal-content"
+style="max-width: 400px;">
+    <span class="close-button" onclick="closeModal('user-modal')">&times;</span>
+    <h2>Akun saya</h2>
+    <div id="user-status">
+        <p>Silahkan Masuk Untuk Mengelola Profil dan Pesanan Anda.</p>
+        <button class="cta-button">Daftar</button>
+    </div>
+</div>
+</div>
+
+<div id="contact-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-button" onclick="closeModal('contact-modal')">&times;</span>
+        <h2>Hubungi Kami</h2>
+        <p style="margin-bottom: 20px;">Butuh bantuan? Tim kami siap melayani anda. Silahkan Hubungi kami melalui saluran berikut:</p>
+        <div id="contact-details">
+        </div>
+    </div>
+</div>
+
+<script src="style.js"></script>
+</body>
+</html>
